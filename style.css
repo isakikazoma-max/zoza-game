@@ -1,0 +1,7 @@
+body { background: #222; margin: 0; padding: 0; text-align: center; }
+#gameCanvas { background: #7ec850; display: block; margin: 20px auto; border: 2px solid #333; }
+#ui { margin: 10px; }
+#ui button { font-size: 1.2em; margin: 0 5px; padding: 10px 20px; border-radius: 8px; border: none; background: #444; color: #fff; cursor: pointer; }
+#ui button:active { background: #222; }
+#message { position: absolute; top: 30%; left: 50%; transform: translate(-50%, -50%); background: #fff; color: #222; padding: 30px 40px; border-radius: 16px; font-size: 1.5em; z-index: 10; box-shadow: 0 0 20px #0008; }
+.hidden { display: none; }
